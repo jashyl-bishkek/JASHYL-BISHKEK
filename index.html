@@ -51,6 +51,13 @@ body.subpage-open #subpage{display:block!important}
 .product-detail h1{font:600 clamp(30px,4vw,46px)/1.08 "Playfair Display";color:var(--green)}
 .product-detail .ask{display:block;font-size:18px;margin:20px 0;color:var(--muted)}
 .product-detail .primary{margin-top:18px}
+
+.related-products{margin-top:58px;padding-top:30px;border-top:1px solid var(--line)}
+.related-products .section-head{margin-bottom:20px}
+.related-products .section-head h2{font:600 clamp(25px,3vw,34px)/1.12 "Playfair Display",serif;color:var(--green);margin:7px 0 0}
+.related-products .subpage-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:760px){.related-products{margin-top:38px;padding-top:24px}.related-products .subpage-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
 @media(max-width:760px){.subpage-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.subpage-categories{grid-template-columns:repeat(2,minmax(0,1fr))}.product-detail{grid-template-columns:1fr;gap:22px}.subpage{padding:28px 5% 55px}}
 @media(max-width:430px){.subpage-categories{grid-template-columns:1fr}.subpage-grid{gap:10px}}
 
@@ -305,12 +312,55 @@ footer .staff-entry{display:inline-block;margin-top:18px;color:#b9c8b8;font-size
 .order-success-note{margin:12px auto 24px!important;padding:16px;background:#f4f5ef;border-radius:12px;color:#355b40!important}
 .order-success .cart-primary-btn{max-width:340px;margin:0 auto;justify-content:center}
 
+
+.pot-color-picker{margin:18px 0}.pot-color-picker>strong{display:block;font-size:13px;color:#31543c;margin-bottom:10px}.pot-color-options{display:flex;flex-wrap:wrap;gap:10px}.pot-color-option{border:1px solid #dfe5dc;background:#fff;border-radius:999px;padding:7px 12px;color:#31543c;display:flex;align-items:center;gap:7px;cursor:pointer;font:inherit;font-size:11px}.pot-color-option.active{border:2px solid #174b34;background:#f1f5ed}.pot-color-dot{width:22px;height:22px;border-radius:50%;border:1px solid #cbd3c9;display:inline-block}
+.pot-volume-detail{margin:10px 0 16px;color:#526354;font-size:15px}.pot-volume-detail strong{color:#203d2d}
+.sale-price-wrap{display:inline-flex;flex-direction:column;align-items:flex-start;gap:2px;line-height:1.25}.sale-price-wrap.compact{min-width:0}.sale-old-price{font-size:12px;color:#879187;text-decoration:line-through;font-weight:500}.sale-new-price{font-size:17px;color:#174b34;font-weight:800}.sale-percent{display:inline-flex;align-items:center;border-radius:20px;background:#f8e9e4;color:#a34c38;padding:3px 8px;font-size:10px;font-weight:800;width:max-content}.sale-price-wrap:not(.compact){flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:8px}.sale-price-wrap:not(.compact) .sale-old-price{font-size:14px}.sale-price-wrap:not(.compact) .sale-new-price{font-size:24px}
+
+/* Store opening hours — Bishkek time */
+.store-hours{max-width:1320px;margin:16px auto 0;padding:0 5%;}
+.store-hours-card{display:flex;align-items:flex-start;gap:13px;padding:15px 18px;border:1px solid #dfe5dc;border-radius:13px;background:#f0f3eb;color:#294632;}
+.store-hours-card.is-closed{background:#fbf1e9;border-color:#ead4c5;color:#75432e;}
+.store-hours-icon{font-size:20px;line-height:1.2;flex:none}
+.store-hours-copy{min-width:0;flex:1}
+.store-hours-copy strong{display:block;font-size:13px;margin-bottom:4px}
+.store-hours-copy p{font-size:12px;line-height:1.6;margin:0;color:inherit}
+.store-hours-copy .store-hours-sub{margin-top:4px;opacity:.84}
+.store-hours-badge{display:inline-flex;align-items:center;border-radius:30px;padding:5px 9px;background:#dcebdc;color:#28613b;font-size:10px;font-weight:700;margin-top:8px;}
+.is-closed .store-hours-badge{background:#f2dfd2;color:#8a4d32}
+.cart-hours{margin:0 0 18px;padding:13px 15px;border-radius:11px;background:#edf2e9;color:#294632;border:1px solid #dce5d8;}
+.cart-hours.is-closed{background:#fbf0e8;color:#75432e;border-color:#ead4c5;}
+.cart-hours strong{display:block;font-size:12px;margin-bottom:4px}
+.cart-hours p{font-size:11px;line-height:1.55;margin:0;color:inherit}
+.cart-hours[hidden]{display:none!important}
+.checkout-hours{margin:18px 0 14px}
+@media(max-width:700px){.store-hours{margin-top:10px;padding:0 4%}.store-hours-card{padding:12px 13px}.store-hours-copy strong{font-size:12px}.store-hours-copy p{font-size:11px}}
+
+/* FAQ — Коротко о главном */
+.faq-section{padding:54px 0 18px;max-width:1040px;margin:0 auto}
+.faq-heading{text-align:center;margin-bottom:24px}
+.faq-heading .eyebrow{margin-bottom:9px}
+.faq-heading h2{font:600 clamp(30px,3.5vw,42px)/1.1 "Playfair Display",serif;color:var(--green);margin:0}
+.faq-list{border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:19px 5px;cursor:pointer;font-size:14px;font-weight:600;color:var(--ink)}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary:after{content:'+';font-size:22px;font-weight:400;color:var(--sage);line-height:1;flex:none}
+.faq-item[open] summary:after{content:'−'}
+.faq-item p{margin:0;padding:0 36px 19px 5px;color:var(--muted);font-size:13px;line-height:1.75;max-width:850px}
+@media(max-width:700px){.faq-section{padding:38px 0 8px}.faq-heading{margin-bottom:17px}.faq-item summary{padding:16px 3px;font-size:13px}.faq-item p{font-size:12px;padding:0 28px 16px 3px}}
 </style>
 </head>
 <body>
 <div class="announcement"><div><span>JASHYL BISHKEK · РАСТЕНИЯ И ВСЁ ДЛЯ УХОДА</span><span>Доставка по Бишкеку · Отправка по Кыргызстану</span></div></div>
 <header><div class="navwrap"><button class="hamb" id="hamb" aria-label="Открыть меню">☰</button><a class="logo" href="#" aria-label="JASHYL BISHKEK — главная"><img src="assets/jashyl-header-logo.png" alt="JASHYL BISHKEK — склад растений"></a><nav class="nav" id="nav"><a class="active" href="#home" data-nav="home">Главная</a><a href="#catalog" data-nav="catalog">Каталог</a><a href="#about" data-nav="about">О компании</a><a href="#contacts" data-nav="contacts">Контакты</a><a class="whatsapp-nav" href="https://wa.me/996501667352" target="_blank" rel="noreferrer">WhatsApp ↗</a></nav><div class="tools"><button class="tool" id="searchToggle" aria-label="Поиск"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button><button class="tool" id="cartToggle" aria-label="Корзина"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 8h16l-1.2 12H5.2L4 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg><span class="count" id="cartCount">0</span></button></div></div><div class="searchbox" id="searchbox"><input id="searchInput" placeholder="Найти растение, горшок или грунт…"></div></header>
-<main>
+ <section class="store-hours" aria-live="polite" aria-label="Время работы магазина">
+   <div class="store-hours-card" id="storeHoursBanner">
+     <span class="store-hours-icon" aria-hidden="true">◷</span>
+     <div class="store-hours-copy"><strong id="storeHoursTitle">Время работы магазина · 10:00–20:00</strong><p id="storeHoursText">Ежедневно по времени Бишкека.</p><p class="store-hours-sub" id="storeHoursSub">Заказы принимаются круглосуточно.</p><span class="store-hours-badge" id="storeHoursBadge">Магазин работает</span></div>
+   </div>
+ </section>
+ <main>
 <section class="hero" id="home"><img class="hero-img" src="https://images.unsplash.com/photo-1614594975525-e45190c55d0b?w=1800&q=90" alt="Зелёное комнатное растение в интерьере"><div class="hero-copy"><div class="eyebrow">JASHYL BISHKEK · BOTANICAL LIVING</div><h1>Природа.<br>В своём пространстве.</h1><p>Растения, стильные горшки и всё необходимое для здорового роста — в одном месте.</p><button class="primary" id="openCatalog" type="button">Открыть каталог <span>↗</span></button></div><div class="hero-stamp"><small>ОТБОРНЫЙ АССОРТИМЕНТ</small><b>Зелень, которая вдохновляет</b><span>Растения из Голландии и Китая · Всё для ухода</span></div></section>
 <section class="benefits"><div class="benefit"><span class="ico">✳</span><div><b>Отборные растения</b><small>Голландия и Китай</small></div></div><div class="benefit"><span class="ico">⌂</span><div><b>Горшки и кашпо</b><small>Польша и Россия</small></div></div><div class="benefit"><span class="ico">♧</span><div><b>Всё для ухода</b><small>Грунты, удобрения, добавки</small></div></div><div class="benefit"><span class="ico">↗</span><div><b>Доставка</b><small>Бишкек и регионы Кыргызстана</small></div></div></section>
 <section class="section" id="catalog"><div class="section-head"><div><div class="eyebrow">ПОДБЕРИТЕ ДЛЯ СЕБЯ</div><h2>Категории ассортимента</h2></div><button class="link catalog-back" id="backHome" type="button">← На главную</button></div><div class="categories">
@@ -336,6 +386,22 @@ footer .staff-entry{display:inline-block;margin-top:18px;color:#b9c8b8;font-size
     
   </div>
   <div class="origin-photo"><img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?w=1200&q=85" alt="Коллекция комнатных растений JASHYL BISHKEK"></div>
+</section>
+
+<section class="faq-section" id="faq" aria-labelledby="faqTitle">
+  <div class="faq-heading">
+    <div class="eyebrow">ОТВЕЧАЕМ НА ВАШИ ВОПРОСЫ</div>
+    <h2 id="faqTitle">Коротко о главном</h2>
+  </div>
+  <div class="faq-list">
+    <details class="faq-item"><summary>Откуда вы привозите растения?</summary><p>Мы предлагаем комнатные растения из Голландии и Китая. Ассортимент зависит от текущих поступлений.</p></details>
+    <details class="faq-item"><summary>Можно ли купить растения оптом?</summary><p>Да, мы работаем с оптовыми покупателями. Напишите нам в WhatsApp, чтобы уточнить ассортимент, наличие и условия заказа.</p></details>
+    <details class="faq-item"><summary>Есть ли доставка?</summary><p>Доставляем по Бишкеку и отправляем заказы в другие регионы Кыргызстана. Условия и стоимость доставки уточняются при оформлении заказа.</p></details>
+    <details class="faq-item"><summary>Можно ли забрать заказ самостоятельно?</summary><p>Да. Самовывоз доступен со склада по адресу: с. Лебединовка, пр. Ленина, 312. Пожалуйста, предварительно согласуйте заказ с менеджером.</p></details>
+    <details class="faq-item"><summary>Как узнать, есть ли товар в наличии?</summary><p>Добавьте товар в корзину и отправьте заказ. Менеджер свяжется с вами, чтобы подтвердить наличие и итоговую стоимость.</p></details>
+    <details class="faq-item"><summary>Когда можно оформить заказ?</summary><p>Заказы на сайте принимаются круглосуточно. Магазин работает ежедневно с 10:00 до 20:00 по времени Бишкека. Заказы, поступившие вне рабочего времени, менеджер обработает после открытия.</p></details>
+    <details class="faq-item"><summary>Помогаете ли вы подобрать растения и товары для ухода?</summary><p>Да, наши сотрудники помогут подобрать растения, горшки, грунты и средства для ухода.</p></details>
+  </div>
 </section>
 </main>
 <section id="subpage" class="subpage" hidden></section>
@@ -382,10 +448,11 @@ footer .staff-entry{display:inline-block;margin-top:18px;color:#b9c8b8;font-size
             <h3>Итого</h3>
             <div id="cartSummaryItems" class="cart-summary-items"></div>
             <div class="cart-summary-row"><span>Количество товаров</span><b id="cartSideCount">0</b></div>
-            <div class="cart-summary-row"><span>Стоимость</span><b>Уточняется</b></div>
+            <div class="cart-summary-row"><span>Стоимость</span><b id="cartSubtotal">—</b></div>
             <div class="cart-total-row"><span>К оплате</span><strong>После подтверждения</strong></div>
             <p class="cart-small-note">Мы уточним наличие и стоимость каждого растения перед подтверждением заказа.</p>
-            <button class="cart-primary-btn" id="goCheckout" type="button">Перейти к оформлению <span>↗</span></button>
+             <div class="cart-hours" id="cartHoursNotice" aria-live="polite"><strong>Время работы магазина · 10:00–20:00</strong><p>Заказы принимаются круглосуточно. В нерабочее время менеджер обработает заказ после 10:00.</p></div>
+             <button class="cart-primary-btn" id="goCheckout" type="button">Перейти к оформлению <span>↗</span></button>
             <div class="cart-assurance"><span>♧</span><p>Поможем подобрать растения и ответим на вопросы по уходу</p></div>
           </div>
           <div class="cart-help"><span>Нужна помощь с выбором?</span><a href="https://wa.me/996501667352" target="_blank" rel="noopener noreferrer">Напишите нам в WhatsApp ↗</a></div>
@@ -404,9 +471,10 @@ footer .staff-entry{display:inline-block;margin-top:18px;color:#b9c8b8;font-size
             <div class="cart-form-grid"><label>Дом *<input name="house" required placeholder="Номер дома"></label><label>Квартира / офис<input name="apartment" placeholder="Например, 45"></label></div>
           </div>
           <details class="cart-more-fields"><summary>Добавить комментарий к заказу</summary><label>Пожелания<textarea name="comment" rows="3" maxlength="1000" placeholder="Подъезд, этаж, ориентир или пожелания"></textarea></label></details>
-          <button class="cart-primary-btn cart-send-btn" id="submitOrderBtn" type="submit">Оформить заказ <span>↗</span></button>
+           <div class="cart-hours checkout-hours" id="checkoutHoursNotice" aria-live="polite"><strong>Время работы магазина · 10:00–20:00</strong><p>Заказы принимаются круглосуточно. В нерабочее время менеджер обработает заказ после 10:00.</p></div>
+           <button class="cart-primary-btn cart-send-btn" id="submitOrderBtn" type="submit">Оформить заказ <span>↗</span></button>
           <p class="cart-small-note" id="checkoutNotice">После оформления заказ поступит в JASHYL BISHKEK. Менеджер свяжется с вами для подтверждения.</p>
-        </form><aside class="checkout-summary"><p class="cart-eyebrow">ВАШ ЗАКАЗ</p><h4>Состав заказа</h4><div id="checkoutSummaryItems"></div><div class="checkout-summary-total"><span>Итого</span><b>Стоимость подтвердит менеджер</b></div><p class="cart-small-note">Фотографии и количество товаров будут переданы менеджеру вместе с заказом.</p></aside></div>
+        </form><aside class="checkout-summary"><p class="cart-eyebrow">ВАШ ЗАКАЗ</p><h4>Состав заказа</h4><div id="checkoutSummaryItems"></div><div class="checkout-summary-total"><span>Итого</span><b id="checkoutGrandTotal">—</b></div><p class="cart-small-note">Фотографии и количество товаров будут переданы менеджеру вместе с заказом.</p></aside></div>
       </section>
       <section id="orderSuccess" class="order-success" hidden aria-live="polite" aria-labelledby="orderSuccessTitle">
         <div class="order-success-icon" aria-hidden="true">✓</div>
@@ -414,7 +482,7 @@ footer .staff-entry{display:inline-block;margin-top:18px;color:#b9c8b8;font-size
         <h3 id="orderSuccessTitle">Заказ успешно оформлен!</h3>
         <p>Ваш заказ принят и передан нашей команде. Спасибо, что выбрали JASHYL BISHKEK 🌿</p>
         <div class="order-success-number">Номер заказа: <strong id="successOrderNumber"></strong></div>
-        <p class="order-success-note"><strong>Что дальше?</strong><br>Наш консультант свяжется с вами в течение 10 минут, чтобы подтвердить заказ и согласовать детали доставки.</p>
+        <p class="order-success-note" id="orderSuccessNote"><strong>Что дальше?</strong><br>Наш консультант свяжется с вами, чтобы подтвердить наличие и согласовать детали заказа.</p>
         <button type="button" class="cart-primary-btn" id="successContinue">Вернуться к покупкам <span>↗</span></button>
       </section>
     </div>
@@ -434,6 +502,27 @@ const demoProducts=[
 {id:8,name:"Замиокулькас",kind:"new",category:"plants-china",plantType:"foliage",img:"https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=650&q=85",tag:"Новинка",description:"Неприхотливое декоративно-лиственное растение. Актуальные размер и наличие уточняйте у менеджера."}
  ];
 let sample=[...demoProducts];
+// Все часы работы рассчитываются по часовому поясу Бишкека, независимо от настроек устройства.
+const JASHYL_TIME_ZONE='Asia/Bishkek';
+function getBishkekClock(){
+  const parts=new Intl.DateTimeFormat('en-GB',{timeZone:JASHYL_TIME_ZONE,hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());
+  const value=type=>Number(parts.find(part=>part.type===type)?.value||0);
+  return {hour:value('hour'),minute:value('minute'),minutes:value('hour')*60+value('minute')};
+}
+function isJashylOpen(){const minutes=getBishkekClock().minutes;return minutes>=600&&minutes<1200;}
+function updateStoreHours(){
+  const open=isJashylOpen();
+  const title=open?'Магазин работает · ежедневно 10:00–20:00':'Магазин сейчас не работает';
+  const text=open?'Мы открыты и принимаем заказы в обычном режиме.':'Вы можете оформить заказ в любое время. Заказы, поступившие в нерабочее время, будут обработаны после ближайшего открытия — в 10:00.';
+  const sub=open?'Заказы принимаются ежедневно с 10:00 до 20:00 по времени Бишкека.':'Наш менеджер свяжется с вами после открытия магазина в 10:00 по времени Бишкека.';
+  const banner=document.getElementById('storeHoursBanner');
+  if(banner){banner.classList.toggle('is-closed',!open);document.getElementById('storeHoursTitle').textContent=title;document.getElementById('storeHoursText').textContent=text;document.getElementById('storeHoursSub').textContent=sub;document.getElementById('storeHoursBadge').textContent=open?'Магазин открыт':'Заказы принимаются круглосуточно';}
+  ['cartHoursNotice','checkoutHoursNotice'].forEach(id=>{const el=document.getElementById(id);if(!el)return;el.classList.toggle('is-closed',!open);el.innerHTML=open?'<strong>Магазин работает · 10:00–20:00</strong><p>Заказ поступит менеджеру и будет обработан в обычном режиме.</p>':'<strong>Магазин сейчас не работает</strong><p>Вы можете оформить заказ сейчас. Заказы, поступившие в нерабочее время, будут обработаны после ближайшего открытия — в 10:00. Менеджер свяжется с вами для подтверждения.</p>';});
+  return open;
+}
+updateStoreHours();
+setInterval(updateStoreHours,30000);
+
 let cart=[];
 const catalogCfg=window.JASHYL_SUPABASE||{};
 const catalogDb=(window.supabase&&catalogCfg.url&&catalogCfg.anonKey)?window.supabase.createClient(catalogCfg.url,catalogCfg.anonKey):null;
@@ -441,7 +530,7 @@ function productFromDatabase(p){
   const group=p.product_group||'plants';
   const origin=p.origin||'other';
   const category=group==='plants'?(origin==='holland'?'plants-holland':origin==='china'?'plants-china':'plants-other'):group;
-  return {id:String(p.id),name:p.name,description:p.description||'',img:(p.images||[])[0]||'',images:p.images||[],category,plantType:p.plant_type||'other',kind:p.status==='sale'?'sale':p.status==='new'?'new':'regular',tag:p.status==='sale'?'Скидка':p.status==='new'?'Новинка':'',priceSom:Number(p.price_som)||0};
+  return {id:String(p.id),name:p.name,description:p.description||'',img:(p.images||[])[0]||'',images:p.images||[],category,plantType:p.plant_type||'other',kind:p.status==='sale'?'sale':p.status==='new'?'new':'regular',tag:p.status==='sale'?'Скидка':p.status==='new'?'Новинка':'',priceSom:Number(p.price_som)||0,potVolume:p.pot_volume==null?null:Number(p.pot_volume),plantHeightCm:p.plant_height_cm==null?null:Number(p.plant_height_cm),transportPotDiameterCm:p.transport_pot_diameter_cm==null?null:Number(p.transport_pot_diameter_cm),soilVariants:Array.isArray(p.soil_variants)?p.soil_variants:[],discountPercent:Number(p.discount_percent)||0,colorVariants:Array.isArray(p.color_variants)?p.color_variants:[]};
 }
 function renderPublicCatalog(){
   document.getElementById('saleCards').innerHTML=sample.filter(p=>p.kind==='sale').map(card).join('');
@@ -461,7 +550,10 @@ async function loadPublicCatalog(){
     document.getElementById('saleCards')?.before(note);
   }
 }
-function card(p){return `<article class="card" data-product="${p.id}" tabindex="0" role="button" aria-label="Открыть ${p.name}"><div class="photo"><img src="${p.img}" alt="${p.name}" loading="lazy"><span class="tag ${p.kind==='new'?'fresh':''}" ${p.tag?'':'hidden'}>${p.tag||''}</span></div><div class="card-body"><div class="card-title">${p.name}</div><div class="card-bottom"><span class="ask">${p.priceSom?Number(p.priceSom).toLocaleString('ru-RU')+' сом':'Уточнить цену'}</span><button class="add" data-add="${p.id}">В корзину +</button></div></div></article>`}
+function isPlantCategory(category){return String(category||'').startsWith('plants-')||category==='plants';}
+function discountedPrice(basePrice, percent){const base=Number(basePrice)||0;const discount=Number(percent)||0;return discount>0?Math.round(base*(100-discount)/100):base;}
+function priceMarkup(basePrice, percent, compact=false){const base=Number(basePrice)||0;if(!base)return '<span class="ask">Уточнить цену</span>';const discount=Number(percent)||0;if(discount<=0)return `<span class="ask">${base.toLocaleString('ru-RU')} сом</span>`;const final=discountedPrice(base,discount);return `<span class="sale-price-wrap ${compact?'compact':''}"><span class="sale-old-price">${base.toLocaleString('ru-RU')} сом</span><strong class="sale-new-price">${final.toLocaleString('ru-RU')} сом</strong><span class="sale-percent">−${discount}%</span></span>`;}
+function card(p){return `<article class="card" data-product="${p.id}" tabindex="0" role="button" aria-label="Открыть ${p.name}"><div class="photo"><img src="${p.img}" alt="${p.name}" loading="lazy"><span class="tag ${p.kind==='new'?'fresh':''}" ${p.tag?'':'hidden'}>${p.tag||''}</span></div><div class="card-body"><div class="card-title">${p.name}</div><div class="card-bottom">${priceMarkup(p.priceSom,p.discountPercent,true)}<button class="add" data-add="${p.id}">В корзину +</button></div></div></article>`}
 loadPublicCatalog();
 const toast=document.getElementById('toast');
 let screenState='home';
@@ -536,10 +628,53 @@ function openCategory(key){
   const items=sample.filter(p=>p.category===key);
   showView(title,`<div class="subpage-grid">${items.map(card).join('')||'<p>В этой категории пока нет опубликованных товаров.</p>'}</div>`);
 }
+let selectedPotVariant=null; let selectedPotProductId=null; let selectedSoilVariant=null;
+function relatedProductsMarkup(product){
+  // Сначала показываем максимально близкие товары, затем полезные сопутствующие.
+  // Это позволяет блоку работать даже если в каталоге пока мало растений.
+  const candidates=sample.filter(item=>String(item.id)!==String(product.id));
+  if(!candidates.length){
+    return `<section class="related-products"><div class="section-head"><div><div class="eyebrow">ПОДБОРКА ДЛЯ ВАС</div><h2>Вам также может понравиться</h2></div></div><p class="empty-category">Пока нет других опубликованных товаров. Загляните позже — мы регулярно обновляем ассортимент.</p></section>`;
+  }
+  const isPlant=isPlantCategory(product.category);
+  const relatedGroups={
+    plants:['pots','soil','fertilizers','additives','accessories'],
+    pots:['plants','soil','accessories'],
+    soil:['plants','pots','fertilizers','additives'],
+    fertilizers:['plants','soil','additives'],
+    additives:['plants','soil','fertilizers'],
+    accessories:['plants','pots']
+  };
+  const groupOf=item=>isPlantCategory(item.category)?'plants':String(item.category||'other');
+  const preferred=relatedGroups[groupOf(product)]||[];
+  const ranked=candidates.map(item=>{
+    const itemGroup=groupOf(item);
+    let score=0;
+    if(item.category===product.category) score+=100;
+    if(isPlant && isPlantCategory(item.category)) score+=45;
+    if(isPlant && product.plantType && item.plantType===product.plantType) score+=25;
+    if(itemGroup===groupOf(product)) score+=35;
+    if(preferred.includes(itemGroup)) score+=20;
+    if(item.kind==='new') score+=2;
+    if(item.kind==='sale') score+=1;
+    return {item,score};
+  }).sort((a,b)=>b.score-a.score || String(a.item.name||'').localeCompare(String(b.item.name||''),'ru'));
+  const related=ranked.slice(0,4).map(x=>x.item);
+  return `<section class="related-products"><div class="section-head"><div><div class="eyebrow">ПОДБОРКА ДЛЯ ВАС</div><h2>Вам также может понравиться</h2></div></div><div class="subpage-grid">${related.map(card).join('')}</div></section>`;
+}
 function openProduct(id){
   const p=sample.find(x=>String(x.id)===String(id)); if(!p)return;
-  showView(p.name,`<div class="product-detail"><img src="${p.img}" alt="${p.name}"><div><div class="eyebrow">${p.tag.toUpperCase()}</div><h1>${p.name}</h1><p>${p.description}</p><span class="ask">${p.priceSom?Number(p.priceSom).toLocaleString('ru-RU')+' сом':'Цена и наличие — уточнить у менеджера'}</span><button class="primary" data-add="${p.id}">Добавить в корзину</button><p><a class="link" href="https://wa.me/996501667352" target="_blank" rel="noreferrer">Задать вопрос в WhatsApp ↗</a></p></div></div>`);
+  selectedPotProductId=String(p.id); selectedPotVariant=(p.colorVariants||[])[0]||null; selectedSoilVariant=(p.soilVariants||[])[0]||null;
+  const hasVariants=p.category==='pots'&&(p.colorVariants||[]).length>0;
+  const image=selectedPotVariant?.image||p.img;
+  const price=selectedPotVariant?.price_som??p.priceSom;
+  const finalPrice=discountedPrice(price,p.discountPercent);
+  const detailPriceMarkup=priceMarkup(price,p.discountPercent);
+  const soilOptions=p.category==='soil'&&(p.soilVariants||[]).length?`<div class="pot-color-picker"><strong>Выберите объём</strong><div class="pot-color-options">${p.soilVariants.map((v,i)=>`<button type="button" class="pot-color-option ${v===selectedSoilVariant?'active':''}" data-soil-variant="${i}">${String(v.volume).replace('.',',')} л</button>`).join('')}</div></div>`:'';
+  const variants=hasVariants?`<div class="pot-color-picker"><strong>Выберите цвет</strong><div class="pot-color-options">${p.colorVariants.map((v,i)=>`<button type="button" class="pot-color-option ${v===selectedPotVariant?'active':''}" data-pot-variant="${i}" title="${v.color}"><span class="pot-color-dot" style="background:${v.hex||'#ddd'}"></span><span>${v.color}</span></button>`).join('')}</div></div>`:'';
+  showView(p.name,`<div class="product-detail"><img id="productDetailImage" src="${image}" alt="${p.name}"><div><div class="eyebrow">${p.tag.toUpperCase()}</div><h1>${p.name}</h1><p>${p.description}</p>${p.category==='pots'&&p.potVolume?`<p class="pot-volume-detail"><strong>Объём:</strong> ${String(p.potVolume).replace('.',',')} л</p>`:''}${isPlantCategory(p.category)&&p.plantHeightCm?`<p><strong>Высота растения:</strong> ${p.plantHeightCm} см</p>`:''}${isPlantCategory(p.category)&&p.transportPotDiameterCm?`<p><strong>Диаметр транспортировочного горшка:</strong> Ø${p.transportPotDiameterCm} см</p>`:''}${soilOptions}${variants}<div id="productDetailPrice">${detailPriceMarkup}</div><button class="primary" data-add="${p.id}" ${hasVariants&&!selectedPotVariant?'disabled':''}>Добавить в корзину</button><p><a class="link" href="https://wa.me/996501667352" target="_blank" rel="noreferrer">Задать вопрос в WhatsApp ↗</a></p></div></div>${relatedProductsMarkup(p)}`);
 }
+
 function openListing(kind){
   const isSale=kind==='sale';
   const items=sample.filter(p=>p.kind===kind);
@@ -562,6 +697,8 @@ document.querySelector('.logo').addEventListener('click',e=>{e.preventDefault();
 
 
 document.addEventListener('click',e=>{
+  const soil=e.target.closest('[data-soil-variant]'); if(soil){const current=sample.find(x=>String(x.id)===String(selectedPotProductId));if(current){selectedSoilVariant=current.soilVariants[Number(soil.dataset.soilVariant)];document.querySelectorAll('[data-soil-variant]').forEach(b=>b.classList.toggle('active',b===soil));const price=document.getElementById('productDetailPrice');if(price)price.textContent=selectedSoilVariant.price_som!=null?Number(selectedSoilVariant.price_som).toLocaleString('ru-RU')+' сом':'Цена уточняется';}return;}
+  const variant=e.target.closest('[data-pot-variant]'); if(variant){const page=document.getElementById('subpage');const current=sample.find(x=>String(x.id)===String(selectedPotProductId));if(current){const v=current.colorVariants[Number(variant.dataset.potVariant)];if(v){selectedPotVariant=v;page.querySelectorAll('[data-pot-variant]').forEach(b=>b.classList.toggle('active',b===variant));const img=page.querySelector('#productDetailImage');if(img)img.src=v.image||current.img;const price=page.querySelector('#productDetailPrice');if(price){const amount=v.price_som??current.priceSom;price.innerHTML=priceMarkup(amount,current.discountPercent);}}}return;}
   const back=e.target.closest('[data-back]'); if(back){goBack();return;} const plantType=e.target.closest('[data-plant-type]'); if(plantType){openPlantType(plantType.dataset.origin,plantType.dataset.plantType);return;}
   const cat=e.target.closest('[data-category]'); if(cat){e.preventDefault();openCategory(cat.dataset.category);return;}
   const view=e.target.closest('[data-open-view]'); if(view){e.preventDefault();openListing(view.dataset.openView);return;}
@@ -579,27 +716,40 @@ function updateCartCount(){
 document.addEventListener('click',e=>{
   const b=e.target.closest('[data-add]');if(!b)return;
   const p=sample.find(x=>String(x.id)===String(b.dataset.add));if(!p)return;
-  const existing=cart.find(item=>item.id===p.id);
-  if(existing)existing.qty+=1;else cart.push({...p,qty:1});
-  updateCartCount();toast.textContent=p.name+' добавлен в корзину';toast.hidden=false;
+  const v=(p.category==='pots'?((String(selectedPotProductId)===String(p.id)&&selectedPotVariant)|| (p.colorVariants||[])[0]||null):null);
+  if(p.category==='pots'&&(p.colorVariants||[]).length&&!v){toast.textContent='Выберите доступный цвет горшка';toast.hidden=false;setTimeout(()=>toast.hidden=true,2200);return;}
+  const soilV=p.category==='soil'?((String(selectedPotProductId)===String(p.id)&&selectedSoilVariant)|| (p.soilVariants||[])[0]||null):null;
+  const baseCartPrice=soilV?.price_som??v?.price_som??p.priceSom;const appliedDiscount=soilV?0:Number(p.discountPercent)||0;const cartItem={...p,selectedColor:v?.color||'',selectedVolume:soilV?.volume||null,img:v?.image||p.img,originalPriceSom:baseCartPrice,discountPercent:appliedDiscount,priceSom:discountedPrice(baseCartPrice,appliedDiscount),qty:1,cartKey:String(p.id)+'::'+(v?.color||'')+'::'+(soilV?.volume||'')};
+  const existing=cart.find(item=>item.cartKey===cartItem.cartKey);
+  if(existing)existing.qty+=1;else cart.push(cartItem);
+  updateCartCount();toast.textContent=p.name+(v?' · '+v.color:'')+' добавлен в корзину';toast.hidden=false;
   setTimeout(()=>toast.hidden=true,2000);
 });
 const overlay=document.getElementById('overlay');
+function getCartPricing(){
+  const knownTotal=cart.reduce((sum,item)=>sum+(Number(item.priceSom)>0?Number(item.priceSom)*Number(item.qty||0):0),0);
+  const hasUnknown=cart.some(item=>!(Number(item.priceSom)>0));
+  return {knownTotal,hasUnknown};
+}
+function formatSom(value){return Number(value||0).toLocaleString('ru-RU')+' сом';}
 function renderCart(){
   const el=document.getElementById('cartItems');
   const count=cart.reduce((sum,item)=>sum+item.qty,0);
   document.getElementById('cartTotalItems').textContent=count;
   document.getElementById('cartSideCount').textContent=count+' шт.';
+  const pricing=getCartPricing();
+  const subtotal=document.getElementById('cartSubtotal');
+  if(subtotal)subtotal.textContent=pricing.hasUnknown?(pricing.knownTotal?('От '+formatSom(pricing.knownTotal)):'Уточняется'):formatSom(pricing.knownTotal);
   const summaryItems=document.getElementById('cartSummaryItems');
   if(summaryItems) summaryItems.innerHTML=cart.map(p=>`<div class="cart-summary-product">
     <img src="${p.img}" alt="Фото товара: ${p.name}" loading="eager" onerror="this.style.visibility='hidden'">
-    <div class="cart-summary-product-info"><strong>${p.name}</strong><div class="cart-summary-product-controls"><button type="button" data-qty="${p.id}" data-delta="-1" aria-label="Уменьшить количество ${p.name}">−</button><span>${p.qty}</span><button type="button" data-qty="${p.id}" data-delta="1" aria-label="Увеличить количество ${p.name}">+</button></div></div>
+    <div class="cart-summary-product-info"><strong>${p.name}${p.selectedColor?' · '+p.selectedColor:''}${p.selectedVolume?' · '+String(p.selectedVolume).replace('.',',')+' л':''}</strong><div class="cart-summary-product-controls"><button type="button" data-qty-key="${p.cartKey}" data-delta="-1" aria-label="Уменьшить количество ${p.name}">−</button><span>${p.qty}</span><button type="button" data-qty-key="${p.cartKey}" data-delta="1" aria-label="Увеличить количество ${p.name}">+</button></div></div>
   </div>`).join('');
   el.innerHTML=cart.length?cart.map(p=>`<article class="cart-product">
     <div class="cart-product-photo"><img src="${p.img}" alt="Фото товара: ${p.name}" loading="eager" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="cart-photo-fallback" hidden>J</span></div>
-    <div class="cart-product-details"><span class="cart-product-origin">ТОВАР · JASHYL BISHKEK</span><strong class="cart-product-name">${p.name}</strong><small>Наличие и цену подтвердит менеджер</small>
-      <div class="cart-product-actions"><div class="cart-quantity"><button type="button" data-qty="${p.id}" data-delta="-1" aria-label="Уменьшить количество">−</button><span>${p.qty}</span><button type="button" data-qty="${p.id}" data-delta="1" aria-label="Увеличить количество">+</button></div><button type="button" class="cart-remove" data-remove="${p.id}">Удалить</button></div>
-    </div><div class="cart-item-price">Стоимость<br><b>уточняется</b></div>
+    <div class="cart-product-details"><span class="cart-product-origin">ТОВАР · JASHYL BISHKEK</span><strong class="cart-product-name">${p.name}${p.selectedColor?' · '+p.selectedColor:''}${p.selectedVolume?' · '+String(p.selectedVolume).replace('.',',')+' л':''}</strong><small>${p.priceSom>0?"Цена указана на сайте":"Наличие и цену подтвердит менеджер"}</small>
+      <div class="cart-product-actions"><div class="cart-quantity"><button type="button" data-qty-key="${p.cartKey}" data-delta="-1" aria-label="Уменьшить количество">−</button><span>${p.qty}</span><button type="button" data-qty-key="${p.cartKey}" data-delta="1" aria-label="Увеличить количество">+</button></div><button type="button" class="cart-remove" data-remove-key="${p.cartKey}">Удалить</button></div>
+    </div><div class="cart-item-price">${Number(p.priceSom)>0?`${p.discountPercent?`<s class="sale-old-price">${formatSom(p.originalPriceSom)}</s><br>`:''}<b>${formatSom(p.priceSom)}</b><br><small>${formatSom(Number(p.priceSom)*Number(p.qty||0))} за ${p.qty} шт.</small>${p.discountPercent?`<br><small class="sale-percent">−${p.discountPercent}%</small>`:''}`:`Стоимость<br><b>уточняется</b>`}</div>
   </article>`).join(''):'<div class="cart-empty"><span>♧</span><h3>Здесь пока свободно</h3><p>Добавьте растения или товары из каталога — и они появятся здесь.</p><button type="button" id="emptyContinue">Перейти в каталог ↗</button></div>';
   document.getElementById('goCheckout').disabled=!cart.length;
   document.getElementById('goCheckout').style.opacity=cart.length?'1':'.45';
@@ -607,7 +757,7 @@ function renderCart(){
   document.getElementById('orderSuccess').hidden=true;
   document.querySelector('.cart-main-grid').hidden=false;
 }
-function openCart(){renderCart();overlay.hidden=false;document.body.classList.add('cart-visible')}
+function openCart(){updateStoreHours();renderCart();overlay.hidden=false;document.body.classList.add('cart-visible')}
 function closeCart(){overlay.hidden=true;document.body.classList.remove('cart-visible')}
 document.getElementById('successContinue').addEventListener('click',closeCart);
 document.getElementById('cartToggle').onclick=openCart;
@@ -615,15 +765,15 @@ document.getElementById('closeCart').onclick=closeCart;
 overlay.addEventListener('click',e=>{if(e.target===overlay)closeCart()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!overlay.hidden)closeCart()});
 document.addEventListener('click',e=>{
-  const q=e.target.closest('[data-qty]');
-  if(q){const item=cart.find(p=>p.id===Number(q.dataset.qty));if(item){item.qty+=Number(q.dataset.delta);if(item.qty<1)cart=cart.filter(p=>p.id!==item.id);updateCartCount();renderCart()}return;}
-  const r=e.target.closest('[data-remove]');
-  if(r){cart=cart.filter(p=>p.id!==Number(r.dataset.remove));updateCartCount();renderCart();return;}
+  const q=e.target.closest('[data-qty-key]');
+  if(q){const item=cart.find(p=>p.cartKey===q.dataset.qtyKey);if(item){item.qty+=Number(q.dataset.delta);if(item.qty<1)cart=cart.filter(p=>p.cartKey!==item.cartKey);updateCartCount();renderCart()}return;}
+  const r=e.target.closest('[data-remove-key]');
+  if(r){cart=cart.filter(p=>p.cartKey!==r.dataset.removeKey);updateCartCount();renderCart();return;}
   if(e.target.closest('#continueShopping')||e.target.closest('#emptyContinue'))closeCart();
-  if(e.target.closest('#goCheckout')){document.querySelector('.cart-main-grid').hidden=true;document.getElementById('cartCheckoutSection').hidden=false;renderCheckoutSummary();document.getElementById('cartCheckoutSection').scrollIntoView({behavior:'smooth',block:'start'});}
+  if(e.target.closest('#goCheckout')){updateStoreHours();document.querySelector('.cart-main-grid').hidden=true;document.getElementById('cartCheckoutSection').hidden=false;renderCheckoutSummary();document.getElementById('cartCheckoutSection').scrollIntoView({behavior:'smooth',block:'start'});}
   if(e.target.closest('#backToCart')){document.getElementById('cartCheckoutSection').hidden=true;document.querySelector('.cart-main-grid').hidden=false;}
 });
-function renderCheckoutSummary(){const root=document.getElementById('checkoutSummaryItems');if(!root)return;root.innerHTML=cart.map(p=>`<div class="checkout-summary-item"><img src="${p.img}" alt="${p.name}"><div><b>${p.name}</b><span>${p.qty} шт. · ${p.priceSom?Number(p.priceSom).toLocaleString('ru-RU')+' сом':'цена уточняется'}</span></div></div>`).join('');}
+function renderCheckoutSummary(){const root=document.getElementById('checkoutSummaryItems');if(!root)return;root.innerHTML=cart.map(p=>`<div class="checkout-summary-item"><img src="${p.img}" alt="${p.name}"><div><b>${p.name}${p.selectedColor?' · '+p.selectedColor:''}${p.selectedVolume?' · '+String(p.selectedVolume).replace('.',',')+' л':''}</b><span>${p.qty} шт. · ${p.discountPercent?`<s>${formatSom(p.originalPriceSom)}</s> <strong>${formatSom(p.priceSom)}</strong> (−${p.discountPercent}%)`:Number(p.priceSom)>0?formatSom(p.priceSom):'цена уточняется'} · ${Number(p.priceSom)>0?formatSom(Number(p.priceSom)*Number(p.qty||0)):'сумма уточняется'}</span></div></div>`).join('');const pricing=getCartPricing();const total=document.getElementById('checkoutGrandTotal');if(total)total.textContent=pricing.hasUnknown?(pricing.knownTotal?('От '+formatSom(pricing.knownTotal)):'Уточняется'):formatSom(pricing.knownTotal);}
 let deliveryMethod='pickup';
 const siteCfg=window.JASHYL_SUPABASE||{};
 const orderDb=(window.supabase&&siteCfg.url&&siteCfg.anonKey)?window.supabase.createClient(siteCfg.url,siteCfg.anonKey):null;
@@ -637,15 +787,17 @@ document.getElementById('checkoutForm').addEventListener('submit',async e=>{
   e.preventDefault();if(!cart.length)return;
   const form=new FormData(e.currentTarget),btn=document.getElementById('submitOrderBtn');
   if(!orderDb){alert('Не удалось подключиться к системе заказов. Попробуйте позже или свяжитесь с нами по телефону.');return;}
-  const items=cart.map(p=>({product_id:String(p.id),name:p.name,image:p.img,quantity:p.qty,unit_price:p.priceSom||null,line_total:p.priceSom?(p.priceSom*p.qty):null}));
+  const items=cart.map(p=>({product_id:String(p.id),name:p.name+(p.selectedColor?' · '+p.selectedColor:'')+(p.selectedVolume?' · '+String(p.selectedVolume).replace('.',',')+' л':''),image:p.img,quantity:p.qty,unit_price:p.priceSom||null,line_total:p.priceSom?(p.priceSom*p.qty):null,selected_color:p.selectedColor||null,selected_volume_l:p.selectedVolume||null}));
   const address=deliveryMethod==='delivery'?[form.get('city'),form.get('street'),`дом ${form.get('house')}`,form.get('apartment')?`кв./офис ${form.get('apartment')}`:''].filter(Boolean).join(', '):'';
-  const payload={customer_name:String(form.get('customerName')||'').trim(),customer_phone:String(form.get('customerPhone')||'').trim(),fulfillment_method:deliveryMethod,city:deliveryMethod==='delivery'?String(form.get('city')||'').trim():'',street:deliveryMethod==='delivery'?String(form.get('street')||'').trim():'',house:deliveryMethod==='delivery'?String(form.get('house')||'').trim():'',apartment:deliveryMethod==='delivery'?String(form.get('apartment')||'').trim():'',address,comment:String(form.get('comment')||'').trim(),items,item_count:cart.reduce((n,p)=>n+p.qty,0),total_som:cart.every(p=>p.priceSom>0)?cart.reduce((sum,p)=>sum+p.priceSom*p.qty,0):null,status:'new'};
+  const storeOpenAtSubmission=updateStoreHours();
+   const payload={customer_name:String(form.get('customerName')||'').trim(),customer_phone:String(form.get('customerPhone')||'').trim(),fulfillment_method:deliveryMethod,city:deliveryMethod==='delivery'?String(form.get('city')||'').trim():'',street:deliveryMethod==='delivery'?String(form.get('street')||'').trim():'',house:deliveryMethod==='delivery'?String(form.get('house')||'').trim():'',apartment:deliveryMethod==='delivery'?String(form.get('apartment')||'').trim():'',address,comment:String(form.get('comment')||'').trim(),items,item_count:cart.reduce((n,p)=>n+p.qty,0),total_som:cart.every(p=>p.priceSom>0)?cart.reduce((sum,p)=>sum+p.priceSom*p.qty,0):null,status:'new',processing_state:storeOpenAtSubmission?'during_hours':'pending_opening'};
   btn.disabled=true;btn.textContent='Отправляем заказ…';
   try{
     const {data,error}=await orderDb.from('orders').insert(payload).select('id').single();
     if(error)throw error;
     const orderNo=data.id.slice(0,8).toUpperCase();
     document.getElementById('successOrderNumber').textContent='№'+orderNo;
+     document.getElementById('orderSuccessNote').innerHTML=storeOpenAtSubmission?'<strong>Что дальше?</strong><br>Ваш заказ принят. Менеджер свяжется с вами для подтверждения наличия и стоимости.':'<strong>Заказ принят!</strong><br>Сейчас магазин не работает. Ваш заказ сохранён и будет обработан после 10:00. Менеджер свяжется с вами для подтверждения наличия и стоимости.';
     document.getElementById('cartCheckoutSection').hidden=true;
     document.querySelector('.cart-main-grid').hidden=true;
     document.getElementById('orderSuccess').hidden=false;
@@ -655,8 +807,42 @@ document.getElementById('checkoutForm').addEventListener('submit',async e=>{
     document.querySelectorAll('[data-method]').forEach(b=>{const active=b.dataset.method==='pickup';b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});
   }catch(err){console.error(err);alert('Не удалось сохранить заказ: '+(err.message||'ошибка соединения')+'. Попробуйте ещё раз.');btn.disabled=false;btn.innerHTML='Оформить заказ <span>↗</span>';}
 });
-document.getElementById('searchToggle').onclick=()=>document.getElementById('searchbox').classList.toggle('open');
-document.getElementById('searchInput').addEventListener('input',e=>{const q=e.target.value.toLowerCase();document.querySelectorAll('.card').forEach(c=>c.style.display=c.textContent.toLowerCase().includes(q)?'':'none')});
+const searchBox=document.getElementById('searchbox');
+const searchInput=document.getElementById('searchInput');
+document.getElementById('searchToggle').onclick=()=>{
+  searchBox.classList.toggle('open');
+  if(searchBox.classList.contains('open')) searchInput.focus();
+};
+function runProductSearch(rawQuery){
+  const query=String(rawQuery||'').trim().toLocaleLowerCase('ru-RU');
+  if(!query) return;
+  const matches=sample.filter(p=>{
+    const haystack=[p.name,p.description,p.category,categoryNames[p.category],p.plantType,p.tag,
+      p.origin,p.product_group,p.potVolume,p.plantHeightCm,p.transportPotDiameterCm,
+      ...(p.colorVariants||[]).map(v=>v.color),
+      ...(p.soilVariants||[]).map(v=>String(v.volume)+' л')
+    ].filter(v=>v!==null&&v!==undefined).join(' ').toLocaleLowerCase('ru-RU');
+    return haystack.includes(query);
+  });
+  const content=matches.length
+    ? `<p class="cart-small-note">Найдено товаров: ${matches.length}</p><div class="subpage-grid">${matches.map(card).join('')}</div>`
+    : `<div class="empty-category">По запросу «${query.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}» ничего не найдено. Попробуйте изменить запрос или напишите нам в WhatsApp.<p><a class="primary" href="https://wa.me/996501667352" target="_blank" rel="noreferrer">Спросить в WhatsApp ↗</a></p></div>`;
+  showView('Результаты поиска',content);
+}
+let searchTimer=null;
+searchInput.addEventListener('input',()=>{
+  clearTimeout(searchTimer);
+  const query=searchInput.value;
+  if(!query.trim()) return;
+  searchTimer=setTimeout(()=>runProductSearch(query),180);
+});
+searchInput.addEventListener('keydown',e=>{
+  if(e.key==='Enter'){
+    e.preventDefault();
+    clearTimeout(searchTimer);
+    runProductSearch(searchInput.value);
+  }
+});
 document.getElementById('hamb').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));
 document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
 </script>

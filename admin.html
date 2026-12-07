@@ -10,9 +10,9 @@
 <style>
 :root{--green:#174b34;--deep:#123b2a;--cream:#f6f5ef;--sage:#e9eee5;--line:#dfe5dc;--muted:#778476;--gold:#c7ae70}
 *{box-sizing:border-box}body{margin:0;background:var(--cream);color:#203d2d;font-family:Manrope,Arial,sans-serif}
-header{background:var(--green);color:#fff;padding:18px max(22px,calc((100vw - 1180px)/2));display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{display:flex;align-items:center;gap:12px}.brand-mark{font-size:30px;color:var(--gold)}.brand b{font:600 23px "Playfair Display",serif;letter-spacing:.04em}.brand small{display:block;font-size:9px;letter-spacing:.22em;color:#d8e1d7}
-.header-right{font-size:11px;letter-spacing:.12em;color:#d9e4d9}
+header{background:#f6f5ef;color:var(--green);padding:18px max(22px,calc((100vw - 1180px)/2));display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px}.brand img{display:block;width:min(220px,42vw);height:auto;max-height:58px;object-fit:contain;object-position:left center;}
+.header-right{font-size:11px;letter-spacing:.12em;color:#526354}
 main{max-width:1180px;margin:0 auto;padding:42px 22px 70px}.eyebrow{font-size:10px;letter-spacing:.2em;color:#8a987f;margin:0 0 10px}h1{font:500 clamp(34px,5vw,54px) "Playfair Display",serif;margin:0 0 10px;color:#193d2c}h2{font:500 27px "Playfair Display",serif;margin:0 0 18px}.lead{color:var(--muted);font-size:14px;line-height:1.7;margin:0 0 30px}
 .panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:25px;box-shadow:0 12px 35px #173d2a0b}
 .login-wrap{max-width:480px;margin:45px auto}.field{display:flex;flex-direction:column;gap:7px;margin-bottom:16px}.field label{font-size:12px;font-weight:700;color:#526354}.field input,.field textarea,.field select{width:100%;border:1px solid #d7dfd5;border-radius:9px;padding:13px 14px;background:#fff;color:#203d2d;font:14px Manrope,Arial;outline:none}.field input:focus,.field textarea:focus,.field select:focus{border-color:#71937a;box-shadow:0 0 0 3px #71937a20}.field textarea{min-height:90px;resize:vertical}
@@ -23,13 +23,15 @@ main{max-width:1180px;margin:0 auto;padding:42px 22px 70px}.eyebrow{font-size:10
 .form-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.hint{font-size:11px;color:var(--muted);line-height:1.6}.message{padding:12px 14px;border-radius:9px;background:#edf3e9;color:#285338;font-size:12px;line-height:1.6;margin:0 0 16px;overflow-wrap:anywhere}.message.error{background:#f8eae6;color:#914936}.empty{text-align:center;padding:35px;color:var(--muted);font-size:13px}.hidden{display:none!important}
 @media(max-width:850px){.layout{grid-template-columns:1fr}.product{grid-template-columns:64px minmax(0,1fr)}.product img{width:64px;height:64px}.actions{grid-column:2;justify-content:flex-start}.panel{padding:19px}main{padding-top:28px}}
 
+.variant-editor{border:1px solid var(--line);border-radius:12px;padding:13px;margin:10px 0;background:#f8faf6}.variant-row{display:grid;grid-template-columns:1fr 130px minmax(160px,1fr) auto;gap:9px;align-items:end;margin:8px 0}.variant-row input{min-width:0;width:100%;border:1px solid #d7dfd5;border-radius:8px;padding:10px;font:12px Manrope}.variant-row label{font-size:10px;color:var(--muted);display:flex;flex-direction:column;gap:5px}.variant-row .variant-remove{border:0;border-radius:8px;background:#f6e9e5;color:#994d3b;padding:10px;cursor:pointer}.variant-row .variant-file{font-size:10px;padding:7px}.color-palette{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.palette-swatch{width:38px;height:38px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #cbd5c9;cursor:pointer;position:relative}.palette-swatch.selected{box-shadow:0 0 0 3px var(--green)}.palette-swatch span{position:absolute;left:50%;top:44px;transform:translateX(-50%);font-size:9px;white-space:nowrap;color:#526354}.palette-add{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:12px 0}.palette-add input[type=text]{border:1px solid #d7dfd5;border-radius:8px;padding:10px;font:12px Manrope}.palette-add input[type=color]{width:42px;height:38px;border:0;background:none;cursor:pointer}.variant-color-dot{display:inline-block;width:13px;height:13px;border-radius:50%;vertical-align:middle;margin-right:6px;border:1px solid #aab5a8}@media(max-width:700px){.variant-row{grid-template-columns:1fr 1fr}.variant-row .variant-file-wrap{grid-column:1/-1}}
 .order-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}.order-head{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}.order-id{font:500 20px "Playfair Display",serif}.order-meta{font-size:11px;color:var(--muted);line-height:1.7}.order-items{display:grid;gap:9px;margin:14px 0}.order-item{display:grid;grid-template-columns:62px 1fr auto;gap:12px;align-items:center}.order-item img{width:62px;height:62px;object-fit:cover;border-radius:9px;background:var(--sage)}.order-total{font-weight:700;color:var(--green);font-size:17px}.order-controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:12px}.order-controls select{border:1px solid var(--line);border-radius:8px;padding:10px;background:white;color:#203d2d;font:12px Manrope}.order-contact{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px;padding:12px;background:#f7f9f5;border-radius:10px;font-size:12px}.order-contact b{display:block;margin-top:3px}.order-wa{display:inline-block;text-decoration:none;padding:10px 13px;border-radius:8px;background:#e9eee5;color:#174b34;font-size:11px;font-weight:700}@media(max-width:600px){.order-contact{grid-template-columns:1fr}.order-item{grid-template-columns:52px 1fr}.order-item img{width:52px;height:52px}.order-item .order-price{grid-column:2}}
 #orderToast{position:fixed;right:22px;top:22px;z-index:9999;max-width:min(390px,calc(100vw - 32px));padding:17px 20px;background:#174b34;color:#fff;border:1px solid #c7ae70;border-radius:14px;box-shadow:0 14px 40px #102b1d40;font:600 14px Manrope,Arial;display:none;line-height:1.55}#orderToast.show{display:block;animation:toastIn .25s ease-out}@keyframes toastIn{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}.notify-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.order-filters{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 16px}.order-filter{border:1px solid var(--line);background:#fff;color:#355642;border-radius:999px;padding:10px 15px;font:700 12px Manrope;cursor:pointer}.order-filter.active{background:var(--green);border-color:var(--green);color:#fff}.order-search{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 14px;margin:0 0 15px}.order-search input{border:0;outline:0;background:transparent;width:100%;padding:14px 0;font:14px Manrope;color:#203d2d}.order-empty{background:#fff;border:1px dashed var(--line);border-radius:12px;padding:28px;text-align:center;color:var(--muted);font-size:13px}
 </style>
 </head>
 <body>
 <div id="orderToast" role="status" aria-live="polite"></div>
-<header><div class="brand"><span class="brand-mark">♧</span><div><b>JASHYL</b><small>BISHKEK · ADMIN</small></div></div><div class="header-right">УПРАВЛЕНИЕ КАТАЛОГОМ</div></header>
+<header><div class="brand"><img src="assets/jashyl-header-logo.png" alt="JASHYL BISHKEK — склад растений"></div><div class="header-right">УПРАВЛЕНИЕ КАТАЛОГОМ</div></header>
 <main>
 <section id="loginView" class="login-wrap panel">
 <p class="eyebrow">ЗАКРЫТЫЙ ДОСТУП</p><h1 id="authTitle">Вход в панель</h1><p class="lead" id="authLead">Для владельца и сотрудников JASHYL BISHKEK.</p>
@@ -49,7 +51,7 @@ main{max-width:1180px;margin:0 auto;padding:42px 22px 70px}.eyebrow{font-size:10
 <p class="eyebrow">JASHYL BISHKEK · КАТАЛОГ</p><h1>Товары</h1><p class="lead">Добавляйте растения, горшки, грунты, удобрения и другие товары. Загружайте фотографии и устанавливайте цену в сомах. Изменения сохраняются в общей онлайн-базе.</p>
 <div class="toolbar"><div class="stats"><div class="stat"><b id="totalCount">0</b> товаров</div><div class="stat"><b id="activeCount">0</b> опубликовано</div><div class="stat"><b id="newOrderCount">0</b> новых заказов</div></div><div class="actions"><button class="btn secondary" id="ordersTab">Заказы</button><button class="btn secondary" id="productsTab">Товары</button><button class="btn secondary" id="logoutBtn">Выйти</button></div></div>
 <div id="appMessage"></div>
-<div id="ordersView" class="hidden"><div class="toolbar" style="margin-top:0"><h2>Заказы покупателей</h2><div class="notify-tools"><button class="btn secondary" id="enableOrderSound" type="button">Включить звук уведомлений</button><button class="btn secondary" id="refreshOrders">Обновить</button></div></div><div id="ordersList" class="product-list"><div class="empty">Загрузка заказов…</div></div></div><div class="layout" id="productsView">
+<div id="ordersView" class="hidden"><div class="toolbar" style="margin-top:0"><h2>Заказы покупателей</h2><div class="notify-tools"><button class="btn secondary" id="enableOrderSound" type="button">Включить звук уведомлений</button><button class="btn secondary" id="refreshOrders">Обновить</button></div></div><div class="order-filters"><button class="order-filter active" data-order-filter="new">Новые <span id="countNew">0</span></button><button class="order-filter" data-order-filter="in_service">В обслуживании <span id="countService">0</span></button><button class="order-filter" data-order-filter="completed">Завершённые <span id="countCompleted">0</span></button></div><label class="order-search"><span aria-hidden="true">⌕</span><input id="orderSearch" type="search" placeholder="Поиск по имени клиента или номеру телефона" autocomplete="off"></label><div id="ordersList" class="product-list"><div class="empty">Загрузка заказов…</div></div></div><div class="layout" id="productsView">
 <section><div class="toolbar" style="margin-top:0"><h2>Ассортимент</h2><button class="btn" id="newBtn">＋ Добавить товар</button></div><div id="productList" class="product-list"><div class="empty">Загрузка каталога…</div></div></section>
 <aside class="panel" id="editorPanel"><p class="eyebrow">КАРТОЧКА ТОВАРА</p><h2 id="editorTitle">Новый товар</h2>
 <form id="productForm">
@@ -61,6 +63,11 @@ main{max-width:1180px;margin:0 auto;padding:42px 22px 70px}.eyebrow{font-size:10
 <div class="field" id="originField"><label for="origin">Поступление</label><select id="origin"><option value="holland">Голландия</option><option value="china">Китай</option><option value="other">Другое</option></select></div>
 <div class="field" id="plantTypeField"><label for="plantType">Категория растений</label><select id="plantType"><option value="flowering">Цветущие</option><option value="foliage">Декоративно-лиственные</option><option value="coniferous">Хвойные</option><option value="succulents">Суккуленты</option></select></div>
 <div class="field"><label for="status">Метка в каталоге</label><select id="status"><option value="regular">Обычный товар</option><option value="new">Новинка</option><option value="sale">Скидка</option></select></div>
+<div class="field hidden" id="discountField"><label for="discountPercent">Размер скидки, % *</label><input id="discountPercent" type="number" min="1" max="99" step="1" inputmode="numeric" placeholder="Например, 15"><p class="hint">Укажите скидку от 1 до 99%. Цена в поле выше считается исходной.</p></div>
+<div class="field hidden" id="plantSpecsField"><label>Характеристики растения</label><div class="field"><label for="plantHeight">Высота растения, см</label><input id="plantHeight" type="number" min="1" max="1000" step="1" placeholder="Например, 80"></div><div class="field"><label for="transportPotDiameter">Диаметр транспортировочного горшка, см</label><input id="transportPotDiameter" type="number" min="1" max="200" step="1" placeholder="Например, 17"></div></div>
+<div class="field hidden" id="soilVariantsField"><label>Объёмы грунта и цены</label><p class="hint">Добавьте варианты фасовки. Для каждого объёма укажите отдельную цену.</p><div id="soilVariantsList"></div><button class="btn secondary" id="addSoilVariant" type="button">＋ Добавить объём</button></div>
+<div class="field hidden" id="potVolumeField"><label for="potVolume">Объём горшка, литров</label><input id="potVolume" type="number" min="0.1" max="999" step="0.1" inputmode="decimal" placeholder="Например, 12"><p class="hint">Укажите объём одного горшка. Можно использовать дробное значение, например 4,2 л.</p></div>
+<div class="field hidden" id="potVariantsField"><label>Цвета и варианты горшка</label><p class="hint">Выберите оттенки из общей палитры. Для каждого выбранного цвета загрузите его фотографию. Остатки не ведём; цену можно оставить общей.</p><div id="potColorPalette" class="color-palette"></div><div class="palette-add"><input id="newPaletteName" type="text" maxlength="40" placeholder="Название нового оттенка"><input id="newPaletteHex" type="color" value="#d8d2c4" aria-label="Цвет нового оттенка"><button class="btn secondary" id="addPaletteColor" type="button">＋ Создать оттенок</button></div><div id="potVariantsList"></div></div>
 <div class="field"><label>Фотографии товара *</label><label class="upload" for="photos"><span style="font-size:28px">＋</span><strong>Нажмите, чтобы выбрать фото</strong><span>Можно выбрать несколько изображений</span></label><input id="photos" type="file" accept="image/jpeg,image/png,image/webp,image/avif" multiple class="hidden"><div id="previews" class="previews"></div><p class="hint">Первое фото будет главным в каталоге. Максимум 8 МБ на фото.</p></div>
 <div class="field"><label><input id="isActive" type="checkbox" checked style="width:auto;margin-right:8px">Опубликован на сайте</label></div>
 <div class="form-actions"><button class="btn" id="saveBtn" type="submit">Сохранить товар</button><button class="btn secondary" id="resetBtn" type="button">Очистить</button></div>
@@ -77,14 +84,23 @@ main{max-width:1180px;margin:0 auto;padding:42px 22px 70px}.eyebrow{font-size:10
   const $ = id => document.getElementById(id);
   const loginView = $('loginView'), appView = $('appView');
   const loginMessage = $('loginMessage'), appMessage = $('appMessage');
-  let db = null, products = [], newFiles = [], existingImages = [], recoveryMode = false;
+  let db = null, products = [], newFiles = [], existingImages = [], recoveryMode = false, potVariants = [], soilVariants = [];
+  const variantFiles = new Map();
   const groupNames = {plants:'Растения',pots:'Горшки',soil:'Грунты',fertilizers:'Удобрения',additives:'Добавки',accessories:'Аксессуары',other:'Другое'};
   function syncProductFields() {
     const isPlant = $('productGroup').value === 'plants';
     $('originField').classList.toggle('hidden', !isPlant);
-    $('plantTypeField').classList.toggle('hidden', !isPlant);
+    $('plantTypeField').classList.toggle('hidden', !isPlant); $('plantSpecsField').classList.toggle('hidden', !isPlant);
   }
-  $('productGroup').addEventListener('change', syncProductFields);
+  $('productGroup').addEventListener('change', () => { syncProductFields(); syncPotVariantsField(); });
+  function syncPotVariantsField(){ const group=$('productGroup').value; const isPot=group==='pots'; $('potVariantsField').classList.toggle('hidden', !isPot); $('potVolumeField').classList.toggle('hidden', !isPot); $('soilVariantsField').classList.toggle('hidden',group!=='soil'); $('plantSpecsField').classList.toggle('hidden',group!=='plants'); }
+  function syncDiscountField() {
+    const isSale = $('status').value === 'sale';
+    $('discountField').classList.toggle('hidden', !isSale);
+    $('discountPercent').required = isSale;
+    if (!isSale) $('discountPercent').value = '';
+  }
+  $('status').addEventListener('change', syncDiscountField);
 
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({
     '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
@@ -110,8 +126,106 @@ main{max-width:1180px;margin:0 auto;padding:42px 22px 70px}.eyebrow{font-size:10
     $('backLoginBtn').classList.toggle('hidden', !enabled);
   }
 
+  let colorPalette = [
+    {name:'Белый',hex:'#f7f7f2'},{name:'Молочный',hex:'#eee5d4'},{name:'Кремовый',hex:'#e6d3b5'},
+    {name:'Бежевый',hex:'#cbb99d'},{name:'Песочный',hex:'#c9ad83'},{name:'Серый',hex:'#929590'},
+    {name:'Графит',hex:'#45494a'},{name:'Чёрный',hex:'#242424'},{name:'Коричневый',hex:'#79543b'},
+    {name:'Терракотовый',hex:'#b7654b'},{name:'Розовый',hex:'#d9a8ad'},{name:'Пудровый',hex:'#c99b91'},
+    {name:'Красный',hex:'#a93632'},{name:'Жёлтый',hex:'#e4c75b'},{name:'Оливковый',hex:'#77764a'},
+    {name:'Зелёный',hex:'#477653'},{name:'Мятный',hex:'#a9c8b4'},{name:'Голубой',hex:'#8eb8c8'},
+    {name:'Синий',hex:'#3f638b'},{name:'Лавандовый',hex:'#a99bbf'}
+  ];
+  async function loadColorPalette(){
+    const {data,error}=await db.from('pot_color_palette').select('id,name,hex').order('name');
+    if(!error && Array.isArray(data) && data.length) colorPalette=data;
+    renderColorPalette();
+  }
+  function renderColorPalette(){
+    const root=$('potColorPalette'); if(!root)return;
+    root.innerHTML=colorPalette.map((c,i)=>`<button type="button" class="palette-swatch ${potVariants.some(v=>v.color===c.name)?'selected':''}" style="background:${esc(c.hex)}" title="${esc(c.name)}" aria-label="${esc(c.name)}" data-palette-index="${i}"><span>${esc(c.name)}</span></button>`).join('');
+    root.querySelectorAll('[data-palette-index]').forEach(b=>b.onclick=()=>{
+      const c=colorPalette[Number(b.dataset.paletteIndex)];
+      const existing=potVariants.findIndex(v=>v.color===c.name);
+      if(existing>=0){potVariants.splice(existing,1);const remapped=new Map();[...variantFiles.entries()].forEach(([k,v])=>{if(k<existing)remapped.set(k,v);else if(k>existing)remapped.set(k-1,v)});variantFiles.clear();remapped.forEach((v,k)=>variantFiles.set(k,v));}
+      else potVariants.push({color:c.name,hex:c.hex,price_som:null,image:''});
+      renderPotVariants();renderColorPalette();
+    });
+  }
+  $('addPaletteColor').addEventListener('click', async (event)=>{
+    event.preventDefault();
+    const button=$('addPaletteColor');
+    const name=$('newPaletteName').value.trim();
+    const hex=$('newPaletteHex').value || '#d8d2c4';
+    clearMessage(appMessage);
+    if(!name){showMessage(appMessage,'Сначала введи название оттенка.',true);$('newPaletteName').focus();return;}
+    if(colorPalette.some(c=>String(c.name).toLocaleLowerCase()===name.toLocaleLowerCase())){showMessage(appMessage,'Такой оттенок уже есть в палитре.',true);return;}
+    button.disabled=true;
+    const originalText=button.textContent;
+    button.textContent='Создаём…';
+    try{
+      let created={name,hex};
+      if(db){
+        const {data,error}=await db.from('pot_color_palette').insert({name,hex}).select('id,name,hex').single();
+        if(error){
+          // Пока SQL-таблица/права не настроены, оттенок всё равно добавляется
+          // в палитру текущей сессии; после настройки SQL он сохранится навсегда.
+          created={name,hex,localOnly:true};
+          colorPalette.push(created);
+          $('newPaletteName').value='';
+          renderColorPalette();
+          showMessage(appMessage,'Оттенок добавлен в палитру на этом устройстве, но не сохранён в общей базе. Выполни SQL-настройку палитры. Причина: '+error.message,true);
+          return;
+        }
+        created=data;
+      }else{
+        created={name,hex,localOnly:true};
+        showMessage(appMessage,'Оттенок добавлен временно. Нет подключения к базе данных.',true);
+      }
+      colorPalette.push(created);
+      $('newPaletteName').value='';
+      renderColorPalette();
+      if(!created.localOnly) showMessage(appMessage,'Оттенок «'+name+'» добавлен в общую палитру.');
+    }catch(error){
+      showMessage(appMessage,'Не удалось создать оттенок: '+(error?.message||String(error)),true);
+    }finally{
+      button.disabled=false;
+      button.textContent=originalText;
+    }
+  });
+  function renderPotVariants(){
+    const root=$('potVariantsList'); if(!root)return;
+    root.innerHTML=potVariants.map((v,i)=>`<div class="variant-editor"><div class="variant-row">
+      <div><span class="variant-color-dot" style="background:${esc(v.hex||'#ddd')}"></span><b>${esc(v.color)}</b></div>
+      <label>Цена, сом<input data-v-price="${i}" type="number" min="0" step="1" placeholder="Общая" value="${v.price_som??''}"></label>
+      <label class="variant-file-wrap">Фото этого цвета<input class="variant-file" data-v-file="${i}" type="file" accept="image/jpeg,image/png,image/webp,image/avif"><small>${v.image?'Фото добавлено':'Фото не выбрано'}</small></label>
+      <button class="variant-remove" type="button" data-v-remove="${i}" aria-label="Убрать цвет">×</button>
+    </div></div>`).join('');
+    root.querySelectorAll('[data-v-price]').forEach(el=>el.oninput=()=>potVariants[Number(el.dataset.vPrice)].price_som=el.value===''?null:Number(el.value));
+    root.querySelectorAll('[data-v-file]').forEach(el=>el.onchange=()=>{const i=Number(el.dataset.vFile);variantFiles.set(i,el.files?.[0]||null);const small=el.parentElement.querySelector('small');if(small)small.textContent=el.files?.[0]?.name||'Фото не выбрано';});
+    root.querySelectorAll('[data-v-remove]').forEach(el=>el.onclick=()=>{const i=Number(el.dataset.vRemove);potVariants.splice(i,1);const next=new Map();[...variantFiles.entries()].forEach(([k,v])=>{if(k<i)next.set(k,v);else if(k>i)next.set(k-1,v)});variantFiles.clear();next.forEach((v,k)=>variantFiles.set(k,v));renderPotVariants();renderColorPalette();});
+  }
+  function renderSoilVariants(){
+    const root=$('soilVariantsList'); if(!root)return;
+    root.innerHTML=soilVariants.map((v,i)=>`<div class="variant-editor"><div class="variant-row" style="grid-template-columns:1fr 1fr auto"><label>Объём, л<input data-soil-volume="${i}" type="number" min="0.1" step="0.1" value="${v.volume??''}" placeholder="Например, 10"></label><label>Цена, сом<input data-soil-price="${i}" type="number" min="0" step="1" value="${v.price_som??''}" placeholder="Цена"></label><button class="variant-remove" type="button" data-soil-remove="${i}">×</button></div></div>`).join('');
+    root.querySelectorAll('[data-soil-volume]').forEach(el=>el.oninput=()=>soilVariants[Number(el.dataset.soilVolume)].volume=el.value===''?null:Number(el.value));
+    root.querySelectorAll('[data-soil-price]').forEach(el=>el.oninput=()=>soilVariants[Number(el.dataset.soilPrice)].price_som=el.value===''?null:Number(el.value));
+    root.querySelectorAll('[data-soil-remove]').forEach(el=>el.onclick=()=>{soilVariants.splice(Number(el.dataset.soilRemove),1);renderSoilVariants();});
+  }
+  $('addSoilVariant').addEventListener('click',()=>{soilVariants.push({volume:null,price_som:null});renderSoilVariants();});
+
+  async function uploadVariantImage(file){
+    if(!file)return null;
+    if(!file.type.startsWith('image/'))throw new Error('Фото цвета должно быть изображением.');
+    if(file.size>8*1024*1024)throw new Error('Фото цвета не должно превышать 8 МБ.');
+    const ext=(file.name.split('.').pop()||'jpg').toLowerCase().replace(/[^a-z0-9]/g,'')||'jpg';
+    const path=`${crypto.randomUUID()}.${ext}`;
+    const {error}=await db.storage.from('product-photos').upload(path,file,{cacheControl:'3600',upsert:false,contentType:file.type});
+    if(error)throw error;
+    return db.storage.from('product-photos').getPublicUrl(path).data.publicUrl;
+  }
+
   function resetForm() {
-    $('productForm').reset(); $('productId').value = ''; $('productGroup').value = 'plants'; syncProductFields();
+    $('productForm').reset(); $('productId').value = ''; $('productGroup').value = 'plants'; syncProductFields(); syncDiscountField(); syncPotVariantsField(); potVariants=[]; soilVariants=[]; $('plantHeight').value=''; $('transportPotDiameter').value=''; variantFiles.clear(); renderPotVariants(); renderColorPalette(); renderSoilVariants();
     $('editorTitle').textContent = 'Новый товар'; $('isActive').checked = true;
     newFiles = []; existingImages = []; renderPreviews();
     $('saveBtn').textContent = 'Сохранить товар';
@@ -157,7 +271,7 @@ main{max-width:1180px;margin:0 auto;padding:42px 22px 70px}.eyebrow{font-size:10
       <article class="product">
         <img src="${esc((p.images || [])[0] || '')}" alt="">
         <div><div class="product-name">${esc(p.name)}</div>
-        <div class="meta">${esc(groupNames[p.product_group] || 'Растения')} · ${p.product_group === 'plants' ? esc(({holland:'Голландия',china:'Китай',other:'Другое'})[p.origin] || p.origin) + ' · ' : ''}${p.is_active ? 'Опубликован' : 'Скрыт'} · ${esc(({new:'Новинка',sale:'Скидка',regular:'Обычный'})[p.status] || p.status)}</div>
+        <div class="meta">${esc(groupNames[p.product_group] || 'Растения')} · ${p.product_group === 'plants' ? esc(({holland:'Голландия',china:'Китай',other:'Другое'})[p.origin] || p.origin) + ' · ' : ''}${p.is_active ? 'Опубликован' : 'Скрыт'} · ${esc(({new:'Новинка',sale:'Скидка',regular:'Обычный'})[p.status] || p.status)}${p.status === 'sale' && Number(p.discount_percent) > 0 ? ` · −${Number(p.discount_percent)}%` : ''}${p.product_group === 'pots' && Array.isArray(p.color_variants) && p.color_variants.length ? ` · ${p.color_variants.length} цветов` : ''}</div>
         <div class="price">${Number(p.price_som).toLocaleString('ru-RU')} сом</div></div>
         <div class="actions"><button class="btn secondary" data-edit="${esc(p.id)}">Изменить</button><button class="btn danger" data-delete="${esc(p.id)}">Удалить</button></div>
       </article>`).join('');
@@ -173,7 +287,17 @@ main{max-width:1180px;margin:0 auto;padding:42px 22px 70px}.eyebrow{font-size:10
   const knownOrderIds = new Set();
   const notifiedOrderIds = new Set();
   let orderPollTimer = null;
-  const statusNames={new:'Новый',confirmed:'Подтверждён',packing:'Собирается',ready:'Готов к выдаче',shipped:'Отправлен',completed:'Выполнен',cancelled:'Отменён'};
+  const statusNames={new:'Новый',confirmed:'Подтверждён',packing:'В обслуживании',in_service:'В обслуживании',ready:'Готов к выдаче',shipped:'Передан в доставку',completed:'Завершён',cancelled:'Отменён'};
+  let activeOrderFilter='new';
+  function orderBucket(status){return status==='new'?'new':(['completed','cancelled'].includes(status)?'completed':'in_service');}
+  function bishkekParts(date){const parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Bishkek',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(date);const get=t=>Number(parts.find(p=>p.type===t)?.value||0);return {year:get('year'),month:get('month'),day:get('day'),hour:get('hour'),minute:get('minute')};}
+  function orderOpeningInfo(order){
+    if(order.processing_state!=='pending_opening'||!order.created_at)return {pending:false,ready:false};
+    const created=new Date(order.created_at);if(Number.isNaN(created.getTime()))return {pending:true,ready:false};
+    const local=bishkekParts(created);const dayOffset=local.hour>=20?1:0;
+    const openingUtc=Date.UTC(local.year,local.month-1,local.day+dayOffset,4,0,0);
+    const ready=Date.now()>=openingUtc;return {pending:!ready,ready};
+  }
   function showOrderToast(message){
     const toast=$('orderToast'); toast.textContent=message; toast.classList.add('show');
     clearTimeout(orderToastTimer); orderToastTimer=setTimeout(()=>toast.classList.remove('show'),6500);
@@ -182,26 +306,44 @@ main{max-width:1180px;margin:0 auto;padding:42px 22px 70px}.eyebrow{font-size:10
     if(!orderSoundEnabled || !orderAudioContext) return;
     try{
       if(orderAudioContext.state==='suspended') orderAudioContext.resume();
-      const now=orderAudioContext.currentTime;
-      // Громкий трёхступенчатый сигнал, повторённый дважды.
-      const notes=[{t:0,f:880,d:.28},{t:.34,f:1175,d:.30},{t:.70,f:1568,d:.48},
-                   {t:1.45,f:880,d:.28},{t:1.79,f:1175,d:.30},{t:2.15,f:1568,d:.58}];
-      notes.forEach(n=>{
-        const osc=orderAudioContext.createOscillator();
-        const gain=orderAudioContext.createGain();
-        const tone=orderAudioContext.createOscillator();
-        const mix=orderAudioContext.createGain();
-        osc.type='square'; osc.frequency.setValueAtTime(n.f,now+n.t);
-        tone.type='sine'; tone.frequency.setValueAtTime(n.f*0.5,now+n.t);
-        gain.gain.setValueAtTime(0.0001,now+n.t);
-        gain.gain.exponentialRampToValueAtTime(0.72,now+n.t+.025);
-        gain.gain.setValueAtTime(0.72,now+n.t+Math.max(.04,n.d-.07));
-        gain.gain.exponentialRampToValueAtTime(0.0001,now+n.t+n.d);
-        mix.gain.value=.55;
-        osc.connect(gain); tone.connect(mix); mix.connect(gain); gain.connect(orderAudioContext.destination);
-        osc.start(now+n.t); tone.start(now+n.t);
-        osc.stop(now+n.t+n.d+.02); tone.stop(now+n.t+n.d+.02);
-      });
+      const ctx=orderAudioContext;
+      const now=ctx.currentTime;
+      // Плотный, громкий сигнал тревоги длительностью около 5 секунд.
+      const master=ctx.createGain();
+      const compressor=ctx.createDynamicsCompressor();
+      master.gain.setValueAtTime(1.45,now);
+      compressor.threshold.setValueAtTime(-24,now);
+      compressor.knee.setValueAtTime(6,now);
+      compressor.ratio.setValueAtTime(16,now);
+      compressor.attack.setValueAtTime(0.002,now);
+      compressor.release.setValueAtTime(0.16,now);
+      master.connect(compressor);
+      compressor.connect(ctx.destination);
+      const pattern=[880,1320,1760,1320,880,660];
+      const step=0.39;
+      const cycle=2.48;
+      for(let repeat=0;repeat<2;repeat++){
+        pattern.forEach((frequency,index)=>{
+          const t=now+repeat*cycle+index*step;
+          const duration=0.34;
+          // Основной резкий тон и более низкая гармоника делают сигнал заметнее.
+          for(const [type,factor,level] of [['square',1,0.62],['triangle',0.5,0.38]]){
+            const osc=ctx.createOscillator();
+            const gain=ctx.createGain();
+            osc.type=type;
+            osc.frequency.setValueAtTime(frequency*factor,t);
+            gain.gain.setValueAtTime(0.0001,t);
+            gain.gain.exponentialRampToValueAtTime(level,t+0.018);
+            gain.gain.setValueAtTime(level,t+duration-0.045);
+            gain.gain.exponentialRampToValueAtTime(0.0001,t+duration);
+            osc.connect(gain);
+            gain.connect(master);
+            osc.start(t);
+            osc.stop(t+duration+0.01);
+          }
+        });
+      }
+      setTimeout(()=>{try{master.disconnect();compressor.disconnect();}catch(e){}},5600);
     }catch(e){console.warn('Не удалось воспроизвести звук заказа',e);}
   }
   $('enableOrderSound').onclick=async()=>{
@@ -249,23 +391,64 @@ main{max-width:1180px;margin:0 auto;padding:42px 22px 70px}.eyebrow{font-size:10
     orderPollTimer=setInterval(()=>loadOrders(true).catch(e=>console.warn('Проверка новых заказов:',e)),3000);
   }
   function renderOrders(){
-    const root=$('ordersList');if(!orders.length){root.innerHTML='<div class="empty">Пока нет заказов.</div>';return;}
-    root.innerHTML=orders.map(o=>{
+    const root=$('ordersList');
+    const counts={new:0,in_service:0,completed:0};
+    orders.forEach(o=>counts[orderBucket(o.status)]++);
+    $('countNew').textContent=counts.new;
+    $('countService').textContent=counts.in_service;
+    $('countCompleted').textContent=counts.completed;
+    const query=($('orderSearch').value||'').trim().toLocaleLowerCase('ru-RU');
+    const visible=orders.filter(o=>{
+      if(orderBucket(o.status)!==activeOrderFilter)return false;
+      if(!query)return true;
+      const name=String(o.customer_name||'').toLocaleLowerCase('ru-RU');
+      const phone=String(o.customer_phone||'').replace(/\D/g,'');
+      const qDigits=query.replace(/\D/g,'');
+      return name.includes(query) || (qDigits && phone.includes(qDigits));
+    });
+    if(!visible.length){root.innerHTML='<div class="order-empty">'+(query?'По вашему запросу ничего не найдено.':'В этом разделе пока нет заказов.')+'</div>';return;}
+    root.innerHTML=visible.map(o=>{
       const items=Array.isArray(o.items)?o.items:[];
-      const date=new Date(o.created_at).toLocaleString('ru-RU');
+      const date=new Date(o.created_at).toLocaleString('ru-RU',{timeZone:'Asia/Bishkek'});
       const address=[o.city,o.street,o.house?`дом ${o.house}`:'',o.apartment?`кв./офис ${o.apartment}`:''].filter(Boolean).join(', ');
       const waItems=items.map(it=>`• ${it.name} — ${Number(it.quantity)||1} шт.${it.line_total!=null?` · ${Number(it.line_total).toLocaleString('ru-RU')} сом`:''}`).join('\n');
       const waAddress=o.fulfillment_method==='delivery'?(address||o.address||'уточним адрес'):'Самовывоз';
       const waTotal=o.total_som==null?'уточним после проверки наличия':`${Number(o.total_som).toLocaleString('ru-RU')} сом`;
       const waText=encodeURIComponent(`Здравствуйте, ${o.customer_name}! 🌿\n\nЭто команда JASHYL BISHKEK. Вы оформили у нас заказ:\n\n${waItems}\n\nИтого: ${waTotal}\nПолучение: ${waAddress}.\n\nПожалуйста, подтвердите, что заказ указан верно. Мы проверим наличие товаров и согласуем с вами детали.\n\nСпасибо, что выбрали JASHYL BISHKEK! 💚`);
-      return `<article class="order-card"><div class="order-head"><div><div class="order-id">Заказ №${esc(o.id.slice(0,8).toUpperCase())}</div><div class="order-meta">${esc(date)} · ${o.fulfillment_method==='delivery'?'Доставка':'Самовывоз'} · ${Number(o.item_count||0)} шт.</div></div><span class="stat">${esc(statusNames[o.status]||o.status)}</span></div>
+      const bucket=orderBucket(o.status);
+      const opening=orderOpeningInfo(o);
+      const openingBadge=opening.pending?'<span class="stat" style="background:#f8eadf;color:#8a4d32;margin-left:6px">Ожидает открытия</span>':opening.ready?'<span class="stat" style="background:#e4f0e3;color:#28613b;margin-left:6px">Можно обрабатывать</span>':'';
+      const selectDisabled=opening.pending?'disabled title="Обработка станет доступна после 10:00 по времени Бишкека"':'';
+      return `<article class="order-card"><div class="order-head"><div><div class="order-id">Заказ №${esc(o.id.slice(0,8).toUpperCase())}</div><div class="order-meta">${esc(date)} · ${o.fulfillment_method==='delivery'?'Доставка':'Самовывоз'} · ${Number(o.item_count||0)} шт.</div></div><div><span class="stat">${esc(statusNames[bucket])}</span>${openingBadge}</div></div>
       <div class="order-contact"><div>Покупатель<b>${esc(o.customer_name)}</b></div><div>Телефон<b>${esc(o.customer_phone)}</b></div><div>Адрес<b>${esc(o.fulfillment_method==='delivery'?(address||o.address||'—'):'Самовывоз')}</b></div><div>Комментарий<b>${esc(o.comment||'—')}</b></div></div>
       <div class="order-items">${items.map(it=>`<div class="order-item"><img src="${esc(it.image||'')}" alt="${esc(it.name)}"><div><b>${esc(it.name)}</b><div class="order-meta">Количество: ${Number(it.quantity)||1}</div></div><div class="order-price">${it.line_total?esc(it.line_total)+' сом':'Цена уточняется'}</div></div>`).join('')}</div>
       <div class="order-head"><div class="order-meta">Сумма: ${o.total_som==null?'уточняется':Number(o.total_som).toLocaleString('ru-RU')+' сом'}</div><a class="order-wa" href="https://wa.me/${String(o.customer_phone||'').replace(/[^0-9]/g,'')}?text=${waText}" target="_blank" rel="noreferrer">Написать в WhatsApp ↗</a></div>
-      <div class="order-controls"><label class="order-meta">Статус заказа</label><select data-order-status="${esc(o.id)}">${Object.entries(statusNames).map(([v,n])=>`<option value="${v}" ${o.status===v?'selected':''}>${n}</option>`).join('')}</select></div></article>`;
+      <div class="order-controls"><label class="order-meta">Статус заказа</label><select data-order-status="${esc(o.id)}" ${selectDisabled}><option value="new" ${bucket==='new'?'selected':''}>Новый</option><option value="packing" ${bucket==='in_service'?'selected':''}>В обслуживании</option><option value="completed" ${bucket==='completed'?'selected':''}>Завершён</option></select></div></article>`;
     }).join('');
-    root.querySelectorAll('[data-order-status]').forEach(sel=>sel.onchange=async()=>{const {error}=await db.from('orders').update({status:sel.value,updated_at:new Date().toISOString()}).eq('id',sel.dataset.orderStatus);if(error){showMessage(appMessage,error.message,true);return;}await loadOrders();});
+    root.querySelectorAll('[data-order-status]').forEach(sel=>sel.onchange=async()=>{
+      const orderId=sel.dataset.orderStatus;
+      const previous=orders.find(o=>String(o.id)===String(orderId))?.status||'new';
+      const nextStatus=sel.value;
+      sel.disabled=true; clearMessage(appMessage);
+      try{
+        const {data,error}=await db.from('orders').update({status:nextStatus,updated_at:new Date().toISOString()}).eq('id',orderId).select('id,status').maybeSingle();
+        if(error)throw error;
+        if(!data)throw new Error('База не подтвердила изменение. Проверьте права UPDATE для таблицы orders (RLS).');
+        showMessage(appMessage,'Статус заказа изменён: '+(statusNames[data.status]||data.status)+'.');
+        await loadOrders();
+      }catch(error){
+        sel.value=previous; sel.disabled=false;
+        const hint=/check constraint|violates check/i.test(error.message)?' В таблице orders ограничение статуса не разрешает in_service — выполните SQL-файл исправления статусов.':/row-level security|permission denied|not allowed/i.test(error.message)?' Проверьте RLS-политику UPDATE для сотрудников в таблице orders.':'';
+        showMessage(appMessage,'Не удалось изменить статус: '+error.message+hint,true);
+      }
+    });
   }
+  document.querySelectorAll('[data-order-filter]').forEach(btn=>btn.addEventListener('click',()=>{
+    activeOrderFilter=btn.dataset.orderFilter;
+    document.querySelectorAll('[data-order-filter]').forEach(b=>b.classList.toggle('active',b===btn));
+    renderOrders();
+  }));
+  $('orderSearch').addEventListener('input',renderOrders);
   $('ordersTab').onclick=async()=>{ $('productsView').classList.add('hidden');$('ordersView').classList.remove('hidden');try{await loadOrders();}catch(e){showMessage(appMessage,'Не удалось загрузить заказы: '+e.message,true);} };
   $('productsTab').onclick=()=>{$('ordersView').classList.add('hidden');$('productsView').classList.remove('hidden');};
   $('refreshOrders').onclick=async()=>{try{await loadOrders();}catch(e){showMessage(appMessage,e.message,true);}};
@@ -275,8 +458,8 @@ main{max-width:1180px;margin:0 auto;padding:42px 22px 70px}.eyebrow{font-size:10
     resetForm();
     $('productId').value = p.id; $('name').value = p.name; $('price').value = p.price_som;
     $('description').value = p.description || ''; $('productGroup').value = p.product_group || 'plants'; syncProductFields(); $('origin').value = p.origin || 'other';
-    $('plantType').value = p.plant_type || 'other'; $('status').value = p.status || 'regular';
-    $('isActive').checked = !!p.is_active; existingImages = [...(p.images || [])];
+    $('plantType').value = p.plant_type || 'other'; $('status').value = p.status || 'regular'; $('discountPercent').value = p.discount_percent || ''; syncDiscountField();
+    $('potVolume').value = p.pot_volume ?? ''; $('plantHeight').value=p.plant_height_cm??''; $('transportPotDiameter').value=p.transport_pot_diameter_cm??''; soilVariants=Array.isArray(p.soil_variants)?p.soil_variants.map(v=>({...v})):[]; renderSoilVariants(); $('isActive').checked = !!p.is_active; existingImages = [...(p.images || [])]; potVariants=Array.isArray(p.color_variants)?p.color_variants.map(v=>({...v})):[]; variantFiles.clear(); syncPotVariantsField(); renderPotVariants(); renderColorPalette();
     $('editorTitle').textContent = 'Редактировать товар'; $('saveBtn').textContent = 'Сохранить изменения';
     renderPreviews(); $('editorPanel').scrollIntoView({ behavior:'smooth', block:'start' });
   }
@@ -312,12 +495,28 @@ main{max-width:1180px;margin:0 auto;padding:42px 22px 70px}.eyebrow{font-size:10
       const name = $('name').value.trim(), price = Number($('price').value);
       if (!name) throw new Error('Укажите название товара.');
       if (!Number.isFinite(price) || price < 0) throw new Error('Укажите корректную цену.');
+      const isSale = $('status').value === 'sale';
+      const discountPercent = isSale ? Number($('discountPercent').value) : 0;
+      if (isSale && (!Number.isInteger(discountPercent) || discountPercent < 1 || discountPercent > 99)) throw new Error('Для скидки укажите целое число от 1 до 99%.');
       if (!existingImages.length && !newFiles.length) throw new Error('Добавьте хотя бы одну фотографию.');
       const images = await uploadImages();
+      let soilPayload=[]; if($('productGroup').value==='soil'){ soilPayload=soilVariants.filter(v=>v.volume!==null&&v.price_som!==null).map(v=>({volume:Number(v.volume),price_som:Number(v.price_som)})); if(soilVariants.length && soilPayload.length!==soilVariants.length) throw new Error('Для каждого объёма грунта укажите объём и цену.'); if(soilPayload.some(v=>v.volume<=0||v.price_som<0)) throw new Error('Проверьте объём и цену грунта.'); }
+      let colorVariants=[];
+      if($('productGroup').value==='pots'){
+        colorVariants=[];
+        for(let i=0;i<potVariants.length;i++){
+          const v=potVariants[i]; const color=String(v.color||'').trim();
+          if(!color)throw new Error(`Выберите цвет в варианте №${i+1}.`);
+          const uploaded=await uploadVariantImage(variantFiles.get(i));
+          const image=uploaded||v.image||'';
+          if(!image)throw new Error(`Добавьте фотографию для цвета «${color}».`);
+          colorVariants.push({color,hex:v.hex||colorPalette.find(c=>c.name===color)?.hex||'#dddddd',price_som:v.price_som===null||v.price_som===''?null:Number(v.price_som),image});
+        }
+      }
       const payload = {
         name, price_som:price, description:$('description').value.trim(),
-        product_group:$('productGroup').value, origin:$('origin').value, plant_type:$('productGroup').value === 'plants' ? $('plantType').value : $('productGroup').value, status:$('status').value,
-        is_active:$('isActive').checked, images, updated_at:new Date().toISOString()
+        product_group:$('productGroup').value, origin:$('origin').value, plant_type:$('productGroup').value === 'plants' ? $('plantType').value : $('productGroup').value, pot_volume:$('productGroup').value==='pots' && $('potVolume').value!=='' ? Number($('potVolume').value) : null, plant_height_cm:$('productGroup').value==='plants'&&$('plantHeight').value!==''?Number($('plantHeight').value):null, transport_pot_diameter_cm:$('productGroup').value==='plants'&&$('transportPotDiameter').value!==''?Number($('transportPotDiameter').value):null, soil_variants:$('productGroup').value==='soil'?soilPayload:[], status:$('status').value, discount_percent:discountPercent,
+        is_active:$('isActive').checked, images, color_variants:colorVariants, updated_at:new Date().toISOString()
       };
       const id = $('productId').value;
       const result = id ? await db.from('products').update(payload).eq('id', id) : await db.from('products').insert(payload);
@@ -352,7 +551,7 @@ main{max-width:1180px;margin:0 auto;padding:42px 22px 70px}.eyebrow{font-size:10
 
     showApp();
     clearMessage(loginMessage);
-    try { await loadProducts(); }
+    try { await loadProducts(); await loadColorPalette(); }
     catch (loadError) { showMessage(appMessage, `Вход выполнен, но каталог не загрузился: ${loadError.message}`, true); }
     try { await loadOrders(); } catch (orderError) { showMessage(appMessage, `Товары доступны. Для заказов нужно выполнить SQL-настройку: ${orderError.message}`, true); }
     if(db && !window.__jashylOrdersRealtime){
@@ -421,7 +620,7 @@ main{max-width:1180px;margin:0 auto;padding:42px 22px 70px}.eyebrow{font-size:10
   $('logoutBtn').onclick = async () => { await db.auth.signOut(); showLogin(); setRecoveryUI(false); };
 
   async function start() {
-    syncProductFields();
+    syncProductFields(); syncDiscountField();
     if (!window.supabase || !cfg.url || !cfg.anonKey || cfg.url.includes('YOUR-') || cfg.anonKey.includes('YOUR_')) {
       showLogin();
       showMessage(loginMessage, 'Не заполнен supabase-config.js. Нужны Project URL и anon/public key из настроек Supabase.', true);
